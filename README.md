@@ -109,23 +109,6 @@ model comparison.
 4. Make sure `data/aqi_data.csv` is accessible to the notebook (update the
    `read.csv(...)` path if you moved the file), then run all cells.
 
-## Team — AQI Analytics
 
-| Name | Roll No. | Branch |
-|---|---|---|
-| Mayank Raj | 23114046 | Civil |
-| Aniket Singh Rathour | 23114901 | Civil |
-| Parasa Srikara Kashyap | 23114058 | Civil |
-| Siva Rama Krishna Yelam | 23114077 | Civil |
-| Karri Pavithra | 23114035 | Civil |
 
-## Future Work
 
-- Cross-validate models for more robust performance estimates
-- Add temporal features (hour, day, season) and monitor for data drift
-- Explore ensemble methods for improved accuracy
-- Deploy the model for real-time AQI prediction with automated alerting
-
-## License
-
-This project is released under the [MIT License](LICENSE).
